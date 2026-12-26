@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "name": "69shuba TW"
+  },
+  "data": [
+    {
+      "name": "69shuba TW",
+      "author": "69shuba vBook adapter",
+      "version": 2,
+      "source": "https://69shuba.tw",
+      "description": "Nguồn 69shuba.tw (bản thử nghiệm)",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "path": "https://raw.githubusercontent.com/kienthaiman1691221766-bot/vbook-69shuba/main/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/kienthaiman1691221766-bot/vbook-69shuba/main/icon.png"
+    }
+  ]
+}
